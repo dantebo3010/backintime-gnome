@@ -80,6 +80,22 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.5.7" date="2026-12-20">
+      <description>
+        <p>Encrypted backups now work with the Back In Time engines that
+           distributions actually package. The previous release stopped
+           offering encryption where it could not work, which was honest
+           but left almost everyone without it: the setup had been written
+           against an engine that no distribution ships.</p>
+        <p>An encrypted destination can now be created and read with the
+           engines on Fedora and on Arch as well, and every copy taken
+           during testing was checked to leave no readable file outside the
+           encrypted store. Debian's engine carries no encryption of this
+           kind at all, so there the option is still explained rather than
+           offered, and the explanation now points at the engine instead of
+           asking the user to wait for an update to this application.</p>
+      </description>
+    </release>
     <release version="0.5.6" date="2026-12-20">
       <description>
         <p>Encrypted backups could not be set up on any of the Back In Time
